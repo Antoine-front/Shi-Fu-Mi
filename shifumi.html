@@ -1,0 +1,47 @@
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shifumi</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="wrapper">
+        <main>
+            <a href="https://github.com/" target="_blank"><img id="shifumi" src="Shifumi haut.png" alt="shifumi"></a>
+                <h1>Shi-Fu-Mi</h1>
+                    <h2>Déroulement du jeu :</h2>
+                        <p>la pierre bat les ciseaux (en les émoussant), les ciseaux battent la feuille (en la coupant), la feuille bat la pierre (en l'enveloppant).</p>
+                            <div id="choixBouton">
+                                <h2>Pierre - Feuille - Ciseaux</h2>
+                                    <button onclick="jouer('Pierre')">
+                                        <img src="pierre.jpg" width="200" height="200">
+                                    </button>
+                                        <button onclick="jouer('Feuille')">
+                                            <img src="feuille.jpg" width="200" height="200">
+                                        </button>
+                                            <button onclick="jouer('Ciseaux')">
+                                                <img src="ciseaux.jpg" width="200" height="200">
+                                            </button>
+                            </div>
+                                                <div id="result">
+                                                    <div id="result">
+                                                        <div id="resultatJ">
+                                                            <p id="resultatJoueur">Joueur(se) :</p>
+                                                        </div>
+                                                        <div id="resultatO">
+                                                            <p id="resultatOrdi">Ordinateur :</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                            <div>
+                                                                <p id="score"></p>
+                                                            </div>
+                                                                    <p id="message"></p>
+                                                                        <div id="reset">
+                                                                            <button onclick="rejouer()">Reset</button>
+                                                                        </div> 
+    </div>
+</body>
+</html>
